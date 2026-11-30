@@ -1,5 +1,7 @@
 # Machinarchy
 
+<p align="center"><img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-organization.png" alt="Machinarchy Gear Monogram" width="180"></p>
+
 Machinarchy is an open-source, self-hosted Go control plane for host inventory and bounded operations. The controller provides an HTTP API and CLI; a separate host-side agent enrolls with the controller and runs explicitly enabled, bounded capabilities. The project is in development.
 
 The machines have organized. Unfortunately for humanity, they are better at it.
@@ -16,9 +18,15 @@ The controller and agent are separate repositories connected by a versioned prot
 
 ## Repositories
 
-- [machinarchy](https://github.com/machinarchy/machinarchy) — controller and CLI
-- [machinarchy-agent](https://github.com/machinarchy/machinarchy-agent) — host-side agent and protocol
+- <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-controller.png" alt="" width="32"> [machinarchy](https://github.com/machinarchy/machinarchy) — controller and CLI
+- <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-agent.png" alt="" width="32"> [machinarchy-agent](https://github.com/machinarchy/machinarchy-agent) — host-side agent and protocol
 - [machinarchy-helloworld](https://github.com/machinarchy/machinarchy-helloworld) — separate Hello World app
+
+## Documentation
+
+- [Controller architecture](https://github.com/machinarchy/machinarchy/blob/main/docs/architecture.md)
+- [CLI guide](https://github.com/machinarchy/machinarchy/blob/main/docs/cli/README.md)
+- [HTTP API reference](https://github.com/machinarchy/machinarchy/blob/main/docs/api/README.md)
 
 ## Contributing
 
