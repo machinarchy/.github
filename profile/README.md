@@ -1,33 +1,29 @@
-# Machinarchy
+<p align="center">
+  <a href="https://github.com/machinarchy/machinarchy"><img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-org-banner.png" alt="Machinarchy. Many machines. One control room. You decide. Rivet the robot stands at a console above a night city of server racks and looks back at you." width="100%"></a>
+</p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-organization.png" alt="Machinarchy Gear Monogram" width="180"></p>
+**Run commands across your Linux servers. See exactly what will happen, and who said yes.**
 
-Machinarchy is an open-source, self-hosted Go control plane for host inventory and bounded operations. The controller provides an HTTP API and CLI; a separate host-side agent enrolls with the controller and runs explicitly enabled, bounded capabilities. The project is in development.
+Machinarchy is a self-hosted control room for a fleet of hosts. It reaches them over SSH or through an agent, and you work in the browser, in the terminal or through the API.
 
-The machines have organized. Unfortunately for humanity, they are better at it.
+- **You see it before it runs.** The hosts, the program and every argument are on screen first.
+- **A second person can say yes.** Nobody approves their own request.
+- **Every action is written down.** The audit trail is append-only.
 
-**Bringing order to machines, one host at a time.**
+[Install and start](https://github.com/machinarchy/machinarchy/blob/main/docs/user/install-and-start.md) · [Web UI](https://github.com/machinarchy/machinarchy/blob/main/docs/user/web-ui.md) · [CLI](https://github.com/machinarchy/machinarchy/blob/main/docs/user/commands.md) · [API](https://github.com/machinarchy/machinarchy/blob/main/docs/api/README.md) · [All documentation](https://github.com/machinarchy/machinarchy/blob/main/docs/README.md)
 
-## The system
+## The parts
 
-- **The Authority — [machinarchy](https://github.com/machinarchy/machinarchy):** the controller, HTTP API, CLI, host inventory, SSH connectivity checks, and bounded Operations. SSH command execution is disabled by default and governed by configured policy.
-- **The Operatives — [machinarchy-agent](https://github.com/machinarchy/machinarchy-agent):** a separate host-side runtime that enrolls with the controller and runs explicitly enabled capabilities. It does not provide a generic remote shell.
-- **The Territory — managed hosts:** hosts represented in the controller's inventory and, where an agent is enrolled, connected through that agent's bounded capability protocol.
+| | Repository | What it does |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-controller.png" alt="" width="48"> | [**machinarchy**](https://github.com/machinarchy/machinarchy) | **The Gear.** The control plane: the server, the web UI, the CLI and the API. Start here. |
+| <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-agent.png" alt="" width="48"> | [**machinarchy-agent**](https://github.com/machinarchy/machinarchy-agent) | **The Crew.** A small program on a host, for machines you can't reach over SSH. It is not a remote shell. |
+| | [machinarchy-helloworld](https://github.com/machinarchy/machinarchy-helloworld) | A separate Hello World app. |
 
-The controller and agent are separate repositories connected by a versioned protocol. The controller repository includes a real-binary end-to-end test for enrollment, capability operations, revocation, and shutdown. This does not establish production readiness or compatibility across published releases.
+## Good to know
 
-## Repositories
+Machinarchy is in development (0.x), and a release may change behaviour: read the [upgrade notes](https://github.com/machinarchy/machinarchy/blob/main/docs/operator/upgrade-notes.md) and [what it can't do yet](https://github.com/machinarchy/machinarchy#what-it-cant-do-yet).
 
-- <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-controller.png" alt="" width="32"> [machinarchy](https://github.com/machinarchy/machinarchy) — controller and CLI
-- <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-agent.png" alt="" width="32"> [machinarchy-agent](https://github.com/machinarchy/machinarchy-agent) — host-side agent and protocol
-- [machinarchy-helloworld](https://github.com/machinarchy/machinarchy-helloworld) — separate Hello World app
+Want to help? Start with the [contribution guide](https://github.com/machinarchy/machinarchy/blob/main/CONTRIBUTING.md). Found a security problem? Report it in private, as the [security policy](https://github.com/machinarchy/machinarchy/blob/main/.github/SECURITY.md) says.
 
-## Documentation
-
-- [Controller architecture](https://github.com/machinarchy/machinarchy/blob/main/docs/architecture.md)
-- [CLI guide](https://github.com/machinarchy/machinarchy/blob/main/docs/cli/README.md)
-- [HTTP API reference](https://github.com/machinarchy/machinarchy/blob/main/docs/api/README.md)
-
-## Contributing
-
-See the [controller contribution guide](https://github.com/machinarchy/machinarchy/blob/main/CONTRIBUTING.md) and [agent contribution guide](https://github.com/machinarchy/machinarchy-agent/blob/main/CONTRIBUTING.md). Security reports should use each repository's private vulnerability reporting process: [controller security policy](https://github.com/machinarchy/machinarchy/blob/main/docs/SECURITY.md) and [agent security policy](https://github.com/machinarchy/machinarchy-agent/blob/main/SECURITY.md).
+*The machines have organized. They still ask first.*
