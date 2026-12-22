@@ -18,7 +18,7 @@ Machinarchy is a self-hosted control room for a fleet of hosts. It reaches them 
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-controller.png" alt="" width="48"> | [**machinarchy**](https://github.com/machinarchy/machinarchy) | **The Gear.** The control plane: the server, the web UI, the CLI and the API. Start here. |
 | <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-agent.png" alt="" width="48"> | [**machinarchy-agent**](https://github.com/machinarchy/machinarchy-agent) | **The Crew.** A small program on a host, for machines you can't reach over SSH. It is not a remote shell. |
-| | [machinarchy-helloworld](https://github.com/machinarchy/machinarchy-helloworld) | A separate Hello World app. |
+| <img src="https://raw.githubusercontent.com/machinarchy/.github/main/assets/machinarchy-helloworld.png" alt="" width="48"> | [machinarchy-helloworld](https://github.com/machinarchy/machinarchy-helloworld) | A separate Hello World app. |
 
 ## Good to know
 
